@@ -37,14 +37,15 @@
     @media(max-width:560px){.top-bar{padding-inline:1rem}.top-bar-right{gap:.65rem}.top-bar-right>span:last-child{display:none}.header-inner{gap:1rem;flex-wrap:wrap}.header-actions{width:100%;justify-content:flex-end}.filter-panel{padding:1.35rem 1rem 0}.filter-row{grid-template-columns:1fr}.results-header,.card-footer{align-items:flex-start;flex-direction:column}.card-actions{width:100%}.card-actions .btn{flex:1}}
   </style>
   
-  <script>
-    (function(n,u){window.CXoneDfo=n;window[n]=window[n]||function(){(window[n].q=window[n].q||[]).push(arguments)};window[n].u=u;const script=document.createElement('script');script.type='module';script.src=u+'?'+Math.round(Date.now()/1000/3600);document.head.appendChild(script)})('cxone','https://web-modules-de-na2.nicecxone-gov.com/loader/1/loader.js');
-    const supportedLanguages=['en-US','es-ES'];
-    let selectedLanguage=localStorage.getItem('demoLanguage')||'en-US';
-    if(!supportedLanguages.includes(selectedLanguage)){selectedLanguage='en-US';localStorage.setItem('demoLanguage',selectedLanguage)}
-    const languageCustomFieldValue=selectedLanguage==='es-ES'?'es-US':'en-US';
-    document.documentElement.lang=selectedLanguage==='es-ES'?'es':'en';
-    cxone('init','5600');
+<script>
+(function(n,u){
+    window.CXoneDfo=n,
+    window[n]=window[n]||function(){(window[n].q=window[n].q||[]).push(arguments)},window[n].u=u,
+    e=document.createElement("script"),e.type="module",e.src=u+"?"+Math.round(Date.now()/1e3/3600),
+    document.head.appendChild(e)
+    })('cxone','https://web-modules-de-na1.niceincontact.com/loader/1/loader.js');
+
+    cxone('init', '5600');
     cxone('guide','init');
     // cxone('chat','setLocale',selectedLanguage);
     

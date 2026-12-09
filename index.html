@@ -56,10 +56,6 @@
     
     cxone('chat','setCustomCss', `
       [data-selector="ACTIVITY_BAR"] { display:none !important; }
-      [data-selector="HEADER"] {
-        background-image:url("https://dsspinetti.github.io/JC_Temp_Demo/JeffersonCounty_2024_Logo_Human-Services_ALL%20WHITE.png") !important;
-        background-repeat:no-repeat !important;background-size:80%;height:60px !important;margin-top:5px;
-      }
       [data-selector="QUEUE_COUNTER_BAR"] { display:none !important; }
     `);
     setTimeout(function(){const style=document.createElement('style');style.textContent=`#cxone-guide-container [data-selector="GUIDE_CHANNEL_BUTTON"]:focus,#cxone-guide-container [data-selector="GUIDE_CHANNEL_BUTTON"]:focus-visible{outline:.2em solid #9CD488 !important;outline-offset:0 !important}`;document.head.appendChild(style)},1000);
